@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Desierto de Atacama.kml</name>
+	<StyleMap id="geocode">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#geocode1</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#geocode0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="geocode0">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+			</Icon>
+		</IconStyle>
+		<LineStyle>
+			<color>00ffffff</color>
+		</LineStyle>
+	</Style>
+	<Style id="geocode1">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+			</Icon>
+		</IconStyle>
+		<LineStyle>
+			<color>00ffffff</color>
+		</LineStyle>
+	</Style>
+	<Placemark id="1.2.1">
+		<name>Desierto de Atacama</name>
+		<address>Antofagasta, Chile</address>
+		<snippet>Antofagasta, Chile</snippet>
+		<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=-23.863418499999998&lng=-69.13284909999999&fid=0x96af46527fef1c47:0x34dbbb7aa8223dc&hl=es-419&gl=bo&client=earth-client&cv=7.3.6.10441&useragent=GoogleEarth/7.3.6.10441(Windows;Microsoft Windows (6.2.9200.0);es-419;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+		<styleUrl>#geocode</styleUrl>
+		<ExtendedData>
+			<Data name="placepageUri">
+				<value>https://www.google.com/earth/rpc/entity?lat=-23.863418499999998&amp;lng=-69.13284909999999&amp;fid=0x96af46527fef1c47:0x34dbbb7aa8223dc&amp;hl=es-419&amp;gl=bo&amp;client=earth-client&amp;cv=7.3.6.10441&amp;useragent=GoogleEarth/7.3.6.10441(Windows;Microsoft Windows (6.2.9200.0);es-419;kml:2.2;client:Pro;type:default)</value>
+			</Data>
+		</ExtendedData>
+		<MultiGeometry>
+			<Point>
+				<coordinates>-69.1328491,-23.8634189,0</coordinates>
+			</Point>
+			<LinearRing>
+				<coordinates>
+					-69.14885444463454,-23.8754229084759,0 -69.14885444463454,-23.85141489152409,0 -69.11684375536547,-23.85141489152409,0 -69.11684375536547,-23.8754229084759,0 -69.14885444463454,-23.8754229084759,0 
+				</coordinates>
+			</LinearRing>
+		</MultiGeometry>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Placemark>
+</Document>
+</kml>
